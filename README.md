@@ -1,6 +1,12 @@
 # Project OpenLFR
 
-A library of line follower robot codes along with their project references. Feel free to contribute. 
+A library of line follower robot codes along with their project references.
+Feel free to contribute to this project, by adding your own LFR code. 
+Contact my email if you want something to be removed. 
+
+## Rules to contribute
+1. The code must be complete and ready to run. 
+2. The code must compile with any fatal errors.
 
 ## Sources
 
