@@ -8,6 +8,8 @@ Contact my email if you want something to be removed.
 1. The code must be complete and ready to run. 
 2. The code must compile with any fatal errors.
 
+## Warning
+There might be some irrelevant/bloat repositories here, so if you are using this to give AI agents reference please supervise.
 ## Sources
 
 - [un0038998/LineFollowerRobot](https://github.com/un0038998/LineFollowerRobot)
